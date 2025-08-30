@@ -1,0 +1,15 @@
+.env
+.env
+*.env
+.env.*
+
+public
+
+node_modules
+
+package-lock.json
+
+.eslintcache
+.stylelintcache
+.parcel-cache
+
